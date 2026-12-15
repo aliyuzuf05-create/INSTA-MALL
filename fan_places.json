@@ -1,0 +1,112 @@
+[
+ {
+  "k": "hospital",
+  "u": "nashwa_098",
+  "name": "ഡോ. അമീന ഹോസ്പിറ്റൽ",
+  "en": "Dr. Ameena Hospital",
+  "emo": "🏥",
+  "said": "Eni oru hospital njn doctor ameena"
+ },
+ {
+  "k": "hospital2",
+  "u": "ashamanoj4m",
+  "name": "തീർത്ഥ മനോജ് ഹോസ്പിറ്റൽ",
+  "en": "Theertha Manoj Hospital",
+  "emo": "🏥",
+  "said": "Hostipal theertha manoj",
+  "x": 120,
+  "z": -620
+ },
+ {
+  "k": "airport",
+  "u": "x_blind._",
+  "name": "X BLIND ഇന്റർനാഷണൽ എയർപോർട്ട്",
+  "en": "X Blind International Airport",
+  "emo": "✈️",
+  "said": "Ethe peril oru airport ✈️ x blind international airport"
+ },
+ {
+  "k": "cricket",
+  "u": "_adil_eey",
+  "name": "ആദിൽ സ്റ്റേഡിയം",
+  "en": "Adil Stadium",
+  "emo": "🏏",
+  "said": "Stadium 🔥"
+ },
+ {
+  "k": "hotel",
+  "u": "_fath_nazmin_",
+  "name": "നസ്മിൻ 5 സ്റ്റാർ ഹോട്ടൽ",
+  "en": "Nazmin 5 Star Hotel",
+  "emo": "🏨",
+  "said": "Allengil oru 5 star hotel",
+  "x": 360,
+  "z": -620
+ },
+ {
+  "k": "fort",
+  "u": "anumo_ll02",
+  "name": "ജയ്പൂർ കോട്ട",
+  "en": "Jaipur Fort",
+  "emo": "🏰",
+  "said": "ജയ്പൂർ കോട്ട",
+  "x": -600,
+  "z": -120
+ },
+ {
+  "k": "lakepark",
+  "u": "anjumohanan89",
+  "name": "ഹാപ്പി പാർക്ക്",
+  "en": "Happy Park",
+  "emo": "🌳",
+  "said": "next we needed a park for everyone"
+ },
+ {
+  "k": "police",
+  "u": "nouh_nazar",
+  "name": "നൗഹ് പോലീസ് സ്റ്റേഷൻ",
+  "en": "Nouh Police Station",
+  "emo": "🚓",
+  "said": "One police station I'm police ms nouh please 🥺",
+  "x": -600,
+  "z": -620
+ },
+ {
+  "k": "preschool",
+  "u": "fathima_naisha_33",
+  "name": "സിപ്പി ഫ്ലോസ് പ്രീസ്കൂൾ",
+  "en": "Zippy Flos Preschool",
+  "emo": "🎒",
+  "said": "I need a preschool named zippy flos by Naisha",
+  "x": -360,
+  "z": -620
+ },
+ {
+  "k": "haunt",
+  "u": "x_blind._",
+  "name": "ഡ്രാക്കുള വില്ല",
+  "en": "Dracula Villa",
+  "emo": "🧛",
+  "said": "Oru private mansion 🙌 dracula vila🧛 (vampire castle)🏰"
+ },
+ {
+  "k": "school2",
+  "u": "faihahere",
+  "name": "ജി.യു.പി. സ്കൂൾ ചെമ്മനാട്",
+  "en": "GUP School Chemmanad",
+  "emo": "🏫",
+  "said": "School വേണം സ്കൂളിലെ പേര് ജി യു പി ചെമ്മനാട് ബെസ്റ്റ്",
+  "x": 120,
+  "z": -380
+ },
+ {
+  "k": "resort",
+  "u": "_craft._.creation",
+  "name": "ഷാം റിസോർട്ട്",
+  "en": "Sham Resort",
+  "emo": "🏝️",
+  "said": "Sham resort",
+  "x": -470,
+  "z": 728
+ }
+]
