@@ -241,12 +241,14 @@ const catName = c => CAT_ML[c] || c;
 
 /* ---------- renderer / scene ---------- */
 const canvas = $('c');
-const renderer = new THREE.WebGLRenderer({ canvas, antialias: devicePixelRatio < 2, powerPreference: 'high-performance' });
+// first visit: guess a tier from the phone so cheap phones start light instead of lagging
+function guessTier() { try { const mem = navigator.deviceMemory || 4, cores = navigator.hardwareConcurrency || 4, touch = matchMedia('(pointer: coarse)').matches; if (mem <= 3 || cores <= 4) return 'low'; if (touch && mem <= 4) return 'medium'; } catch (e) { } return 'high'; }
+const TIER = (() => { let g = 'auto', a = ''; try { g = JSON.parse(localStorage.getItem('city_settings') || '{}').gfx || 'auto'; a = localStorage.getItem('city_autotier') || ''; } catch (e) { } const q = (location.search.match(/[?&]gfx=(\w+)/) || [])[1]; if (q) g = q; const auto = g === 'auto'; return { auto, t: auto ? (a || guessTier()) : g }; })();
+const renderer = new THREE.WebGLRenderer({ canvas, antialias: devicePixelRatio < 2 && TIER.t === 'high', powerPreference: 'high-performance' });
 renderer.setPixelRatio(Math.min(devicePixelRatio, 1.5));
 renderer.setSize(innerWidth, innerHeight);
 /* ---- REALISTIC GRAPHICS (High setting): tone mapping, sky, sun shadows, PBR ---- */
 // graphics tier: 'auto' (default) picks from the phone's speed and remembers it; or user's choice high / medium / low
-const TIER = (() => { let g = 'auto', a = ''; try { g = JSON.parse(localStorage.getItem('city_settings') || '{}').gfx || 'auto'; a = localStorage.getItem('city_autotier') || ''; } catch (e) { } const q = (location.search.match(/[?&]gfx=(\w+)/) || [])[1]; if (q) g = q; const auto = g === 'auto'; return { auto, t: auto ? (a || 'high') : g }; })();
 const RG = TIER.t !== 'low';
 // 🎨 DREAM style (Monument Valley-like): pastel colours, golden light, soft lavender shadows. ?style=real or settings switch brings back the realistic look
 const DREAM = (() => { let st = ''; try { st = localStorage.getItem('city_style') || ''; } catch (e) { } const q = (location.search.match(/[?&]style=(\w+)/) || [])[1]; if (q) st = q; return st !== 'real'; })();
@@ -428,6 +430,7 @@ function adaptUpdate(dt) {
   if (fps < 26) {
     DPR.good = 0;
     if (DPR.cur > 1.01) setD(Math.max(1, DPR.cur - 0.25));
+    else if (fps < 22 && !SHADOW_OK && !sun.castShadow && DPR.cur > (RG ? 0.86 : 0.71)) { setD(Math.max(RG ? 0.85 : 0.7, DPR.cur - 0.15)); VIEW.d = Math.min(VIEW.d, RG ? 600 : 450); if (!DPR.told && RG) { DPR.told = 1; toast('🐢 ഗെയിം സ്ലോ ആണോ? ⚙️ → 📱 ഗ്രാഫിക്സ് → ലോ അമർത്തൂ, വേഗം കൂടും'); } }
     else if (sun.castShadow || SHADOW_OK) { SHADOW_OK = false; sun.castShadow = false; VIEW.d = Math.min(VIEW.d, 700); if (TIER.auto) try { localStorage.setItem('city_autotier', 'medium'); } catch (e) { } }
     else if (fps < 20 && TIER.auto && RG) try { localStorage.setItem('city_autotier', 'low'); } catch (e) { } // lighter look from next visit
   } else if (fps > 52 && DPR.cur < DPR.max - 0.01) { if (++DPR.good >= 2) { DPR.good = 0; setD(Math.min(DPR.max, DPR.cur + 0.25)); } }
