@@ -9,7 +9,8 @@
 | 25 Nov | "One comment = a place named after you" | 1,379 | 16.8 s | 24 | 36 | 6 | 3 |
 | 1 Dec | City name revealed: ARVENCIA | **4,338** | 18.9 s | 71 | 105 | 5 | 10 |
 | 3 Dec | Resort + 11 stores + riddle/villa puzzle | 1,883 | **9.0 s (worst)** | 20 | 39 | 8 | 0 |
-| 15 Dec | "One comment = a store in your name" + 424 stores + rule (stills with zoom) | (check tomorrow) | | | | | |
+| 15 Dec | "One comment = a store in your name" + 424 stores + rule (stills with zoom) | 918 (lowest) | | 9 | 25 | 0 | |
+| 16 Dec | Comment-reply hook (@shiva___yamini___ "pookie store") + real drone + all 25 new stores + Little Star School, jokes (gym "six pack", dance, "aura tuition") | (check tomorrow) | | | | | |
 
 ## What works
 - A **story moment** beats a list: construction start, a vote with a date, a big reveal. These get the most views and the longest watch time.
@@ -27,6 +28,10 @@
 - The hook ("one comment = one store") is decent but it's not a story. Next time open with a surprise, a question or a challenge ("Did your store open today? Pause and look 👀").
 - The game's HUD buttons cluttered some shots. Hide the HUD in drone/sign shots.
 - No vote or reason to comment beyond the rule. Next time add one simple question that gets comments (e.g. "what should ARVENCIA build next?").
+
+## 16 Dec check (views from Instagram insights)
+- City-name reveal (4,339) and the dated vote (3,735) still lead. The plain list reel of 15 Dec got the fewest views (918) and 0 shares.
+- Used today: comment-reply hook, real moving drone, jokes on the funniest stores, no HUD. Long reel (88 s) because all 25 stores are shown; watch whether retention drops in the silent last third of the store list.
 
 ## Ideas to try
 - "Pause and find your store" grid of 9-12 new signs (Founders Wall style), since that format kept people watching longest.
