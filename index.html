@@ -1233,7 +1233,7 @@ function openStadium() {
 let FANP = [];
 const fanp = k => FANP.find(f => f.k === k);
 const fanSkip = (x, z) => FANP.some(f => f.x === x && f.z === z);
-const KIND = { resort: 'ബീച്ച് റിസോർട്ട്', school2: 'സ്കൂൾ', police: 'പോലീസ് സ്റ്റേഷൻ', preschool: 'പ്രീസ്കൂൾ', haunt: 'ഡ്രാക്കുള വില്ല', hospital: 'ഹോസ്പിറ്റൽ', hospital2: 'ഹോസ്പിറ്റൽ', airport: 'എയർപോർട്ട്', cricket: 'സ്റ്റേഡിയം', hotel: '5 സ്റ്റാർ ഹോട്ടൽ', fort: 'കോട്ട', lakepark: 'പാർക്ക്' };
+const KIND = { resort: 'ബീച്ച് റിസോർട്ട്', school2: 'സ്കൂൾ', school3: 'സ്കൂൾ', police: 'പോലീസ് സ്റ്റേഷൻ', preschool: 'പ്രീസ്കൂൾ', haunt: 'ഡ്രാക്കുള വില്ല', hospital: 'ഹോസ്പിറ്റൽ', hospital2: 'ഹോസ്പിറ്റൽ', airport: 'എയർപോർട്ട്', cricket: 'സ്റ്റേഡിയം', hotel: '5 സ്റ്റാർ ഹോട്ടൽ', fort: 'കോട്ട', lakepark: 'പാർക്ക്' };
 function fanEntry(f, ex, ez, tx, tz) { f.ex = ex; f.ez = ez; f.tx = tx; f.tz = tz; f.seen = false; place(f.emo + ' ' + f.name, ex, ez, tx, tz); }
 function openFan(f) {
   $('cShare').style.display = 'none'; showStoreStats(null);
@@ -1291,6 +1291,19 @@ function fanSchool(cx, cz, f) {
   fanBoard(f, cx + 60, cz + 85, '+z', '#1565c0');
   treeZone(cx - 105, cz + 60, cx - 30, cz + 95, 8);
   fanEntry(f, cx, cz + 70, cx, cz - 10);
+}
+function smallSchool(cx, cz, f) { // compact school on the empty strip north of the railway station (follower idea)
+  city.box(cx, 0.1, cz, 150, 0.1, 76, '#c5e1a5');
+  building(cx, cz + 20, 72, 20, 13, '#fff59d', { win: '#fff8e1', trim: '#7b1fa2', floor: 4.6 });
+  building(cx - 48, cz + 22, 20, 16, 9, '#f8bbd0', { win: '#fff8e1', trim: '#7b1fa2', floor: 4.6 }); building(cx + 48, cz + 22, 20, 16, 9, '#b3e5fc', { win: '#fff8e1', trim: '#7b1fa2', floor: 4.6 });
+  label(['⭐ ' + f.name, f.sub || 'സ്കൂൾ'], cx, 9.5, cz + 9.7, 46, 7, '-z', '#7b1fa2', '#fff');
+  solid(cx - 30, 6, cz - 4, 0.4, 12, 0.4, '#e0e0e0'); city.box(cx - 28.2, 11, cz - 4, 4, 0.9, 0.1, '#ff9933'); city.box(cx - 28.2, 10.1, cz - 4, 4, 0.9, 0.1, '#ffffff'); city.box(cx - 28.2, 9.2, cz - 4, 4, 0.9, 0.1, '#138808');
+  city.box(cx + 20, 0.12, cz - 8, 50, 0.1, 22, '#ff8a65');
+  const RB = ['#e53935', '#fb8c00', '#fdd835', '#43a047', '#1e88e5', '#8e24aa'];
+  for (let i = 0; i < 10; i++) city.sph(cx + 2 + (i % 5) * 9, 0.9, cz - 12 + Math.floor(i / 5) * 8, 0.9, RB[i % 6]);
+  for (const dx of [-4, 4]) solid(cx - 50 + dx, 3, cz - 10, 0.3, 6, 0.3, '#ab47bc'); city.box(cx - 50, 6, cz - 10, 8.6, 0.3, 0.3, '#ab47bc'); city.box(cx - 50, 1.8, cz - 10, 1.6, 0.2, 0.8, '#ffeb3b');
+  fanBoard(f, cx + 50, cz - 33, '-z', '#7b1fa2');
+  fanEntry(f, cx, cz - 30, cx, cz + 20);
 }
 function policeStation(cx, cz, f) {
   city.box(cx, 0.1, cz, 214, 0.1, 200, '#cfd8dc');
@@ -3183,7 +3196,7 @@ async function boot() {
   badiadkaTown(-120, -620);
   if (!fanSkip(-600, -120)) apartments(-600, -120, '🏢 തെങ്ങിൻ തോപ്പ് വില്ലാസ്'); madhurTemple(-600, 120); cherooniMasjid(-600, 360);
   lakePark(-600, -360); railway(-120); airport(); cityHall(120, 360); petrol(-120, 360); welcomeArch(); nh66(); busStops(); armainCounter(-60, 188); beach();
-  for (const f of FANP) { if (f.k === 'hospital2') hospital(f.x, f.z, f); else if (f.k === 'hotel') hotel5(f.x, f.z, f); else if (f.k === 'fort') fort(f.x, f.z, f); else if (f.k === 'police') policeStation(f.x, f.z, f); else if (f.k === 'school2') fanSchool(f.x, f.z, f); else if (f.k === 'preschool') preschool(f.x, f.z, f); else if (f.k === 'resort') resort(f.x, f.z, f); }
+  for (const f of FANP) { if (f.k === 'hospital2') hospital(f.x, f.z, f); else if (f.k === 'hotel') hotel5(f.x, f.z, f); else if (f.k === 'fort') fort(f.x, f.z, f); else if (f.k === 'police') policeStation(f.x, f.z, f); else if (f.k === 'school2') fanSchool(f.x, f.z, f); else if (f.k === 'preschool') preschool(f.x, f.z, f); else if (f.k === 'resort') resort(f.x, f.z, f); else if (f.k === 'school3') smallSchool(f.x, f.z, f); }
   waterPark(WPARK.x, WPARK.z); hauntedHouse(HAUNT.x, HAUNT.z); zoo(ZOO.x, ZOO.z); emergency();
   football(FOOT.x, FOOT.z, (SPECIALS[0] && SPECIALS[0].u) || 'h4.__.d7__');
   treeZone(-740, -740, -730, 740, 20, true); treeZone(-90, 280, -60, 330, 4);
