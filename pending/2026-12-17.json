@@ -1,0 +1,464 @@
+{
+ "date": "2026-12-17",
+ "status": "NOT LIVE - needs adding to KAWAI-MALL insta-mall-data/stores.json (this run had no access to that repo)",
+ "new_stores": [
+  {
+   "u": "fthm_jenna",
+   "n": "Jenna's Cute Store",
+   "c": "Cute & Aesthetic",
+   "e": "🎀",
+   "d": "Cute  store  aa",
+   "l": 0,
+   "nw": 1,
+   "_src": "comment",
+   "_comment_id": "18170403505487669"
+  },
+  {
+   "u": "ayaana_hanan",
+   "n": "Suga Bias Shop",
+   "c": "Cute & Aesthetic",
+   "e": "💜",
+   "d": "Oru suga bias shop athil kurach bts lighsticks",
+   "l": 0,
+   "nw": 1,
+   "_src": "comment",
+   "_comment_id": "18102835583407014"
+  },
+  {
+   "u": "samaya._123__y_yy",
+   "n": "Samaya's Beauty Parlour",
+   "c": "Beauty",
+   "e": "💅",
+   "d": "Beauty parlour",
+   "l": 0,
+   "nw": 1,
+   "_src": "comment",
+   "_comment_id": "18104911340071738"
+  },
+  {
+   "u": "suhanakallil",
+   "n": "Suhana's Fish Shop",
+   "c": "Food",
+   "e": "🐟",
+   "d": "Fish shop",
+   "l": 0,
+   "nw": 1,
+   "_src": "comment",
+   "_comment_id": "18422648809089148"
+  },
+  {
+   "u": "_aadhi_256_",
+   "n": "Aadhi's Gaming Store",
+   "c": "Games",
+   "e": "🎮",
+   "d": "Gaming store",
+   "l": 0,
+   "nw": 1,
+   "_src": "comment",
+   "_comment_id": "17979043905194757"
+  },
+  {
+   "u": "ftm_hibaa14",
+   "n": "Hiba's Drawing Class",
+   "c": "Stationery",
+   "e": "🎨",
+   "d": "Drawing class",
+   "l": 0,
+   "nw": 1,
+   "_src": "comment",
+   "_comment_id": "18083667086737141"
+  },
+  {
+   "u": "shaylajac165",
+   "n": "Aathmika Tuition",
+   "c": "General",
+   "e": "📚",
+   "d": "Aathmika tution",
+   "l": 0,
+   "nw": 1,
+   "_src": "comment",
+   "_comment_id": "18115512233247740"
+  },
+  {
+   "u": "anvi_thaa_the_owl",
+   "n": "Anvitha's Crochet Store",
+   "c": "Handmade",
+   "e": "🧶",
+   "d": "Crochet item 's store",
+   "l": 0,
+   "nw": 1,
+   "_src": "comment",
+   "_comment_id": "18123446971999086"
+  },
+  {
+   "u": "_amiyyeee_",
+   "n": "Amiyye's Song Shop",
+   "c": "General",
+   "e": "🎶",
+   "d": "Song shop",
+   "l": 0,
+   "nw": 1,
+   "_src": "comment",
+   "_comment_id": "17918527350591919"
+  },
+  {
+   "u": "naii.iffh",
+   "n": "Naif Gaming Class",
+   "c": "Games",
+   "e": "🎮",
+   "d": "Naif gaming class / Gaming class Gaming class 🔥🔥🔥🔥🔥🔥🔥🔥 plss",
+   "l": 0,
+   "nw": 1,
+   "_src": "comment",
+   "_comment_id": "18459124774134355"
+  },
+  {
+   "u": "salufhxx",
+   "n": "Salima Mini Korea",
+   "c": "Cute & Aesthetic",
+   "e": "🇰🇷",
+   "d": "Salima mini koreaa",
+   "l": 0,
+   "nw": 1,
+   "_src": "comment",
+   "_comment_id": "18292929103294258"
+  },
+  {
+   "u": "na_it_hi_ka",
+   "n": "Naithika's Gifts & Hampers",
+   "c": "General",
+   "e": "🎁",
+   "d": "Gift& hampers",
+   "l": 0,
+   "nw": 1,
+   "_src": "comment",
+   "_comment_id": "18036188717858094"
+  },
+  {
+   "u": "_.ayaaneeeeeee._",
+   "n": "Ayaan's Sports Shop",
+   "c": "Sports",
+   "e": "⚽",
+   "d": "Ayaans sports shop",
+   "l": 0,
+   "nw": 1,
+   "_src": "comment",
+   "_comment_id": "18114988694189781"
+  },
+  {
+   "u": "gloria1_2_3",
+   "n": "Big Boss Shop",
+   "c": "General",
+   "e": "📺",
+   "d": "Big boss shop",
+   "l": 0,
+   "nw": 1,
+   "_src": "comment",
+   "_comment_id": "18105142004432471"
+  },
+  {
+   "u": "_sinshad_shizz_",
+   "n": "Sinshad's PC Game Shop",
+   "c": "Games",
+   "e": "🕹️",
+   "d": "Sinshad's pc game shop",
+   "l": 0,
+   "nw": 1,
+   "_src": "comment",
+   "_comment_id": "18146112685617327"
+  },
+  {
+   "u": "filsa_mehry",
+   "n": "Filsa's Modern Hospital",
+   "c": "General",
+   "e": "🏥",
+   "d": "Oru filsa's modern hospital 🙌",
+   "l": 0,
+   "nw": 1,
+   "_src": "comment",
+   "_comment_id": "17972327919200942"
+  },
+  {
+   "u": "the__adhu_z__._",
+   "n": "Adhuz Japanese Anime Shop",
+   "c": "Cute & Aesthetic",
+   "e": "🎌",
+   "d": "Adhuz Japanese anime shop❤️",
+   "l": 0,
+   "nw": 1,
+   "_src": "comment",
+   "_comment_id": "18113989358224506"
+  },
+  {
+   "u": "l_i_n_s_h_a_f_a_t_h_i_m_a",
+   "n": "Linsha Black Pant Shop",
+   "c": "Fashion",
+   "e": "👖",
+   "d": "Linsha black pant shop",
+   "l": 0,
+   "nw": 1,
+   "_src": "comment",
+   "_comment_id": "17995961622116147"
+  },
+  {
+   "u": "shalinir3624",
+   "n": "Decuts Mart Kavya",
+   "c": "General",
+   "e": "🛒",
+   "d": "Decuts mart kavya pls😍😢😢😢",
+   "l": 0,
+   "nw": 1,
+   "_src": "comment",
+   "_comment_id": "18125503909944411"
+  },
+  {
+   "u": "azlankareem",
+   "n": "Goalkeeper Glove Store",
+   "c": "Sports",
+   "e": "🧤",
+   "d": "goalkeeper glove store",
+   "l": 0,
+   "nw": 1,
+   "_src": "comment",
+   "_comment_id": "18108435452344623"
+  },
+  {
+   "u": "hair_uus",
+   "n": "ASMR Cute Items",
+   "c": "Cute & Aesthetic",
+   "e": "🎀",
+   "d": "Asmr cute items ❤️",
+   "l": 0,
+   "nw": 1,
+   "_src": "comment",
+   "_comment_id": "17926683303462580"
+  },
+  {
+   "u": "shijina800",
+   "n": "Shijina's Ice Cream",
+   "c": "Food",
+   "e": "🍦",
+   "d": "Ice cream",
+   "l": 0,
+   "nw": 1,
+   "_src": "comment",
+   "_comment_id": "17898965358432245"
+  },
+  {
+   "u": "rajeenashan12",
+   "n": "Hannu's DJ Bar",
+   "c": "General",
+   "e": "🎧",
+   "d": "Hannu's dj bar",
+   "l": 0,
+   "nw": 1,
+   "_src": "comment",
+   "_comment_id": "17876543664643960"
+  },
+  {
+   "u": "bobyboby35785",
+   "n": "Jyothy's Store",
+   "c": "General",
+   "e": "🏪",
+   "d": "Jy / Jyothy",
+   "l": 0,
+   "nw": 1,
+   "_src": "comment",
+   "_comment_id": "18129653971930099"
+  },
+  {
+   "u": "dolphin.80209864",
+   "n": "Aesthetic Pookie Kawaii Shop",
+   "c": "Cute & Aesthetic",
+   "e": "🎀",
+   "d": "Aesthetic pookie kawaii shop venamq😢",
+   "l": 0,
+   "nw": 1,
+   "_src": "comment",
+   "_comment_id": "18112715747525384"
+  },
+  {
+   "u": "remyapv.90",
+   "n": "K-pop Lights & Lamp Store",
+   "c": "Cute & Aesthetic",
+   "e": "💡",
+   "d": "all the kpop lights lamp kpop Store please",
+   "l": 0,
+   "nw": 1,
+   "_src": "comment",
+   "_comment_id": "18119268122065552"
+  },
+  {
+   "u": "theertha_sugesh",
+   "n": "Strawbelle Cute Stationery",
+   "c": "Stationery",
+   "e": "🍓",
+   "d": "Strewbelle.cute stationary shop pls",
+   "l": 0,
+   "nw": 1,
+   "_src": "comment",
+   "_comment_id": "18045325868839779"
+  },
+  {
+   "u": "noushad17985",
+   "n": "Noushad's Hair Saloon",
+   "c": "Beauty",
+   "e": "💇",
+   "d": "Saloon hair shop",
+   "l": 0,
+   "nw": 1,
+   "_src": "comment",
+   "_comment_id": "18651320974040442"
+  },
+  {
+   "u": "bavitha__12345",
+   "n": "Aaru's Hot Wheelz Store",
+   "c": "Toys",
+   "e": "🏎️",
+   "d": "Aaru's Hot wheels stores 🫶🏻",
+   "l": 0,
+   "nw": 1,
+   "_src": "comment",
+   "_comment_id": "17987661177136376"
+  },
+  {
+   "u": "jinitha.km",
+   "n": "Dheksha's Volleyball Club",
+   "c": "Sports",
+   "e": "🏐",
+   "d": "Volleyball 🏐 court\nDheksha Janaki coach",
+   "l": 0,
+   "nw": 1,
+   "_src": "comment",
+   "_comment_id": "18116490497234844"
+  },
+  {
+   "u": "littyg67",
+   "n": "Cuties Minisso",
+   "c": "Cute & Aesthetic",
+   "e": "🎀",
+   "d": "Cuties Miniso venam",
+   "l": 0,
+   "nw": 1,
+   "_src": "comment",
+   "_comment_id": "18167186494447831"
+  },
+  {
+   "u": "f_shilza.v",
+   "n": "Shilu's Crochet Class",
+   "c": "Handmade",
+   "e": "🧶",
+   "d": "Shilu’s crochet class",
+   "l": 0,
+   "nw": 1,
+   "_src": "comment",
+   "_comment_id": "18133096909886971"
+  },
+  {
+   "u": "r_i_z_a_fathima_cuteee",
+   "n": "Riza's Car Shop",
+   "c": "General",
+   "e": "🚗",
+   "d": "Car shop",
+   "l": 0,
+   "nw": 1,
+   "_src": "comment",
+   "_comment_id": "17962874943018130"
+  },
+  {
+   "u": "aminirafeeque",
+   "n": "Amini's Boxing Class",
+   "c": "Sports",
+   "e": "🥊",
+   "d": "Boxing class",
+   "l": 0,
+   "nw": 1,
+   "_src": "comment",
+   "_comment_id": "18121891652014422"
+  },
+  {
+   "u": "nandu.1293",
+   "n": "Nandu's BTS Shop",
+   "c": "Cute & Aesthetic",
+   "e": "💜",
+   "d": "Bts shop",
+   "l": 0,
+   "nw": 1,
+   "_src": "comment",
+   "_comment_id": "18033199586872164"
+  },
+  {
+   "u": "rajilarajila167",
+   "n": "Ami's Kitchen",
+   "c": "Food",
+   "e": "🍳",
+   "d": "എന്നെ കൂടി ami's Kichen",
+   "l": 0,
+   "nw": 1,
+   "_src": "dm",
+   "_recipient_id": "1843425990241826"
+  },
+  {
+   "u": "_usha__joseph",
+   "n": "Roshin Z-X Store",
+   "c": "General",
+   "e": "🏪",
+   "d": "ROSHIN Z-X STORE. VANAM. PLS",
+   "l": 0,
+   "nw": 1,
+   "_src": "dm",
+   "_recipient_id": "1923072642023758"
+  }
+ ],
+ "renames": [
+  {
+   "u": "ashamanoj4m",
+   "old": "@ashamanoj4m-ന്റെ കട",
+   "n": "Theertha Manoj Makeup Shop",
+   "c": "Beauty",
+   "e": "💄",
+   "_comment_id": "17932199235434146"
+  },
+  {
+   "u": "benseera.noufal",
+   "old": "@benseera.noufal-ന്റെ കട",
+   "n": "Zenha Aesthetic Store",
+   "c": "Cute & Aesthetic",
+   "e": "🎀",
+   "_comment_id": "17900328309615584"
+  },
+  {
+   "u": "kxrthiiiiiiii__",
+   "old": "@kxrthiiiiiiii__'s Cute & Aesthetic Store",
+   "n": "Ego Class",
+   "c": "General",
+   "e": "🔥",
+   "_comment_id": "17967907764080005"
+  },
+  {
+   "u": "fairy_artist_089",
+   "old": "Car Service by @fairy_artist_089",
+   "n": "Stylish Car Service",
+   "c": "General",
+   "e": "🚗",
+   "_comment_id": "18131019046676271"
+  }
+ ],
+ "special_place_requests": [
+  {
+   "u": "jinitha.km",
+   "want": "Volleyball court, coach Dheksha Janaki",
+   "said": "Volleyball 🏐 court\nDheksha Janaki coach"
+  },
+  {
+   "u": "filsa_mehry",
+   "want": "Hospital",
+   "said": "Oru filsa's modern hospital 🙌"
+  },
+  {
+   "u": "_usha__joseph",
+   "want": "Police station (DM); earlier also ROSHIN's FOOTBALL STADIUM",
+   "said": "Aniku oru police station VANAM pls"
+  }
+ ]
+}
