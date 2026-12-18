@@ -1,0 +1,243 @@
+{
+ "date": "2026-12-18",
+ "status": "NOT LIVE - needs adding to KAWAI-MALL insta-mall-data/stores.json together with pending/2026-12-17.json (this run had no access to the KAWAI-MALL repo). Nobody has been told their store is open; no story posted.",
+ "new_stores": [
+  {
+   "u": "beenaameesha",
+   "n": "Isha's Pookie Shop",
+   "c": "Cute & Aesthetic",
+   "e": "🎀",
+   "d": "Isha's pookie shop cute items",
+   "l": 0,
+   "nw": 1,
+   "_src": "comment",
+   "_comment_id": "18428761645153563"
+  },
+  {
+   "u": "sonaaahhhhew",
+   "n": "Bella Fashion Store",
+   "c": "Fashion",
+   "e": "👗",
+   "d": "Bella fashion store",
+   "l": 0,
+   "nw": 1,
+   "_src": "comment",
+   "_comment_id": "18104204027560360"
+  },
+  {
+   "u": "itsme.alan14",
+   "n": "Foot Boy Jersey Shop",
+   "c": "Sports",
+   "e": "⚽",
+   "d": "Jersey shop ( its. me. alan14 ) name. Foot boy",
+   "l": 0,
+   "nw": 1,
+   "_src": "comment",
+   "_comment_id": "18104297741674606"
+  },
+  {
+   "u": "de_r1n5",
+   "n": "Derin's Tuff Restaurant",
+   "c": "Food",
+   "e": "🍽️",
+   "d": "Derin’s  tuff Rsstaurant",
+   "l": 0,
+   "nw": 1,
+   "_src": "comment",
+   "_comment_id": "17922283185469807"
+  },
+  {
+   "u": "_anuuu.hkhhh",
+   "n": "Jewellery by @_anuuu.hkhhh",
+   "c": "Jewellery",
+   "e": "💍",
+   "d": "Jewellery",
+   "l": 0,
+   "nw": 1,
+   "_src": "comment",
+   "_comment_id": "17913375450329183"
+  },
+  {
+   "u": "cyberking_op",
+   "n": "Cyberking Toy Shop",
+   "c": "Toys",
+   "e": "🧸",
+   "d": "Toy shop open",
+   "l": 0,
+   "nw": 1,
+   "_src": "comment",
+   "_comment_id": "18006380346051477"
+  },
+  {
+   "u": "anukuttys",
+   "n": "അനുക്കുട്ടി ഗോൾഡ് & ഫോൺ കട",
+   "c": "Jewellery",
+   "e": "💍",
+   "d": "ഗോൾഡ് / ഫോൺ കട",
+   "l": 0,
+   "nw": 1,
+   "_src": "comment",
+   "_comment_id": "18140410543733686",
+   "_note": "asked for gold and a phone shop in two comments; one store covers both"
+  },
+  {
+   "u": "hajshameertv",
+   "n": "Mashidha Cake Shop",
+   "c": "Food",
+   "e": "🎂",
+   "d": "Cake shop Mashidha",
+   "l": 0,
+   "nw": 1,
+   "_src": "comment",
+   "_comment_id": "18420681553088835"
+  },
+  {
+   "u": "kavithakavitha3232",
+   "n": "Srividya Comedy Centre",
+   "c": "General",
+   "e": "😂",
+   "d": "Srividya comedy Centre",
+   "l": 0,
+   "nw": 1,
+   "_src": "comment",
+   "_comment_id": "18115421423238293"
+  },
+  {
+   "u": "sreenanda39279",
+   "n": "Sreenanda ബേക്കറി",
+   "c": "Food",
+   "e": "🥐",
+   "d": "എന്റെ കട ബേക്കറി Sreenanda39279 😍",
+   "l": 0,
+   "nw": 1,
+   "_src": "comment",
+   "_comment_id": "17969353368232690"
+  },
+  {
+   "u": "ayin_uuuu_km10",
+   "n": "ZACA Aquatics",
+   "c": "Pets",
+   "e": "🐠",
+   "d": "ZACA aquatics / Means Fish farm",
+   "l": 0,
+   "nw": 1,
+   "_src": "comment",
+   "_comment_id": "18193573651420069"
+  },
+  {
+   "u": "_jewel_15",
+   "n": "Jewel's Dance & Music Class",
+   "c": "General",
+   "e": "💃",
+   "d": "Enik oru dance and music class venam 🥹( _jewel_15)❤️",
+   "l": 0,
+   "nw": 1,
+   "_src": "comment",
+   "_comment_id": "18140376355672812"
+  }
+ ],
+ "second_stores": [
+  {
+   "u": "_mario____28",
+   "n": "Gold Mansion",
+   "c": "Jewellery",
+   "e": "🏰",
+   "d": "Gold mansion",
+   "l": 0,
+   "nw": 1,
+   "_src": "DM",
+   "_comment_id": "",
+   "_note": "has Mario Gym & Turf live; asked in DM 17 Dec"
+  },
+  {
+   "u": "merzih_entertainment_",
+   "n": "MyGG Shop",
+   "c": "Electronics",
+   "e": "📱",
+   "d": "MYG shop",
+   "l": 0,
+   "nw": 1,
+   "_src": "comment",
+   "_comment_id": "18048471974832026",
+   "_note": "has 2 stores live; brand renamed (MyG -> MyGG)"
+  },
+  {
+   "u": "_ame_ena_ami_",
+   "n": "Ameena's Cake Shop",
+   "c": "Food",
+   "e": "🎂",
+   "d": "Ameena 's cake shop",
+   "l": 0,
+   "nw": 1,
+   "_src": "comment",
+   "_comment_id": "18172005901471782",
+   "_note": "has 2 stores live (ice cream, Chinese dress)"
+  },
+  {
+   "u": "rajilarajila167",
+   "n": "Besties Shop",
+   "c": "General",
+   "e": "👭",
+   "d": "Besties shop വേണം",
+   "l": 0,
+   "nw": 1,
+   "_src": "DM",
+   "_comment_id": "",
+   "_note": "Ami's Kitchen is in 2026-12-17 pending; Ali told her Besties Shop is on the list too"
+  },
+  {
+   "u": "anvi_thaa_the_owl",
+   "n": "Aura Tuition Centre",
+   "c": "General",
+   "e": "📚",
+   "d": "Aura tuition centre",
+   "l": 0,
+   "nw": 1,
+   "_src": "comment",
+   "_comment_id": "18137583940741803",
+   "_note": "Anvitha's Crochet Store is in 2026-12-17 pending"
+  },
+  {
+   "u": "filsa_mehry",
+   "n": "Filsa's Makeup Store",
+   "c": "Beauty",
+   "e": "💄",
+   "d": "Filsa's makup store",
+   "l": 0,
+   "nw": 1,
+   "_src": "comment",
+   "_comment_id": "18396147985230849",
+   "_note": "Filsa's Modern Hospital is in 2026-12-17 pending"
+  }
+ ],
+ "renames": [
+  {
+   "u": "_cherry_blossom_knots_",
+   "old": "Zahwa's Store",
+   "n": "Zahwa's Pookie Store",
+   "c": "Cute & Aesthetic",
+   "e": "🎀",
+   "_comment_id": "18116502572224863",
+   "said": "Zahwa's pookie store 🎀🎀korean items"
+  }
+ ],
+ "special_place_requests": [
+  {
+   "u": "ayin_uuuu_km10",
+   "want": "Fish farm (ZACA aquatics)",
+   "said": "Means Fish farm"
+  }
+ ],
+ "birthdays": [],
+ "puzzle_answers": [],
+ "followers": 856,
+ "photo_or_media_dms": [
+  "benseera.noufal (17 Dec, after 'Insta malililla' - probably a screenshot)",
+  "merzih_entertainment_ (17 Dec)",
+  "_usha__joseph (16 Dec, 2)",
+  "tkrimeshlal (16 Dec)"
+ ],
+ "support": [
+  "ponnu.9362710 (DM): game does not open on her phone ('openaavunnila'), still waiting (18 Dec 07:31 UTC 'Onnum kittiyilalo')"
+ ]
+}
