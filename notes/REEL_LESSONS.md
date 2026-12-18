@@ -11,7 +11,8 @@
 | 3 Dec | Resort + 11 stores + riddle/villa puzzle | 1,883 | **9.0 s (worst)** | 20 | 39 | 8 | 0 |
 | 15 Dec | "One comment = a store in your name" + 424 stores + rule (stills with zoom) | 918 (lowest) | | 9 | 25 | 0 | |
 | 16 Dec | Comment-reply hook (@shiva___yamini___ "pookie store") + real drone + all 25 new stores + Little Star School, jokes (gym "six pack", dance, "aura tuition") | 1,905 (17 Dec) | | 27 | 88 | | |
-| 17 Dec | No new stores live (store job left 37 requests pending). "449 stores - is yours here? pause and look" + funny city stats (3 chaya kadas, ice creams, 2 mandi, 2 gyms, 4 dance classes) + "only ~31 free shops left" urgency, 37.6 s | (check tomorrow) | | | | | |
+| 17 Dec | No new stores live (store job left 37 requests pending). "449 stores - is yours here? pause and look" + funny city stats (3 chaya kadas, ice creams, 2 mandi, 2 gyms, 4 dance classes) + "only ~31 free shops left" urgency, 37.6 s | 1,423 (18 Dec, ~1 day) | | 23 | 50 | | |
+| 18 Dec | Still no new stores live (49 requests pending in pending/2026-12-17 + 2026-12-18). ARVENCIA city tour of followers' places (X Blind Airport, Nouh Police Station, Dr. Ameena Hospital, Nazmin 5 Star Hotel) with jokes + 449 stores + "your requests are on the list" + "what should ARVENCIA build next?" question, ~39 s | (check tomorrow) | | | | | |
 
 ## What works
 - A **story moment** beats a list: construction start, a vote with a date, a big reveal. These get the most views and the longest watch time.
@@ -42,3 +43,8 @@
 ## 17 Dec check
 - 16 Dec comment-reply reel: 1,905 views, 88 comments in a day - about 2x the 15 Dec list reel (973). Comment-reply hook + jokes works; keep it whenever stores are added.
 - No stores went live today, so used the 'find your store' (pause and look) hook + scarcity (few free shops left) instead. Short (37.6 s) to protect watch time.
+
+## 18 Dec check
+- Last 5 reels (views): 16 Dec comment-reply + drone 2,049 / 95 comments (best of the daily reels); 17 Dec find-your-store + city stats 1,423 / 50 comments; 15 Dec plain list 991 / 25 (worst). Older leaders: city-name reveal 4,363, dated vote 3,753.
+- The comment-reply hook needs a store that went live; on days with no new stores the reel loses its best hook. Today used a story-style city tour of places named after followers (closest to the "story moment" that works) plus a "what next?" question to pull comments.
+- Store requests were promised "next update" in comment replies on 17 Dec but did not go live on 17 or 18 Dec: getting them live is the best fix for reel reach too.
