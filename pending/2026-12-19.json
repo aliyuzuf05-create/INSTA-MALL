@@ -1,0 +1,111 @@
+{
+ "date": "2026-12-19",
+ "status": "NOT LIVE - needs adding to KAWAI-MALL insta-mall-data/stores.json together with pending/2026-12-17.json and pending/2026-12-18.json (third run in a row without access to the KAWAI-MALL repo). Nobody has been told their store is open; no story posted.",
+ "new_stores": [
+  {
+   "u": "___hathim___.",
+   "n": "Hathim's Manthi Kada",
+   "c": "Food",
+   "e": "🍗",
+   "d": "Manthi kada",
+   "l": 0,
+   "nw": 1,
+   "_src": "comment",
+   "_comment_id": "17921512335554353"
+  },
+  {
+   "u": "ji_n_ee_sh_a",
+   "n": "Jineesha Pharmacy",
+   "c": "General",
+   "e": "💊",
+   "d": "Jineesha pharmacy medical shopping",
+   "l": 0,
+   "nw": 1,
+   "_src": "comment",
+   "_comment_id": "18205212775382211"
+  },
+  {
+   "u": "devaaaaaaaa5901",
+   "n": "Devaa's Theater",
+   "c": "Cinema",
+   "e": "🎬",
+   "d": "Oru theyator",
+   "l": 0,
+   "nw": 1,
+   "_src": "comment",
+   "_comment_id": "17926566321525616"
+  },
+  {
+   "u": "akku_ishu_vibes",
+   "n": "Akku's 5 Star Hotel",
+   "c": "Food",
+   "e": "⭐",
+   "d": "Oru 5 star hotel. Please🙏",
+   "l": 0,
+   "nw": 1,
+   "_src": "comment",
+   "_comment_id": "18001423320023469"
+  },
+  {
+   "u": "itz_yogi_th",
+   "n": "Yogith 7 Star Hotel",
+   "c": "Food",
+   "e": "🏨",
+   "d": "Oru 7 star hotel pinne athinu per yogith_official-112 enn idu",
+   "l": 0,
+   "nw": 1,
+   "_src": "comment",
+   "_comment_id": "18162771250580296"
+  }
+ ],
+ "special_place_requests": [
+  {
+   "u": "itz_yogi_th",
+   "k": "hotel",
+   "name": "യോഗിത് 7 സ്റ്റാർ ഹോട്ടൽ",
+   "en": "Yogith 7 Star Hotel",
+   "emo": "🏨",
+   "said": "Oru 7 star hotel pinne athinu per yogith_official-112 enn idu",
+   "_note": "best special-place request of the day; also kept as a store above"
+  },
+  {
+   "u": "akku_ishu_vibes",
+   "k": "hotel",
+   "en": "Akku's 5 Star Hotel",
+   "said": "Oru 5 star hotel. Please🙏",
+   "_note": "store only (a 5 star hotel fan place already exists)"
+  }
+ ],
+ "villa_requests": [
+  {
+   "u": "ponnu.9362710",
+   "said": "Oru.villa.venam",
+   "_comment_id": "18137335070494120",
+   "_note": "already has Ponnuze Garments"
+  }
+ ],
+ "repeats_already_pending": [
+  "_sinshad_shizz_ (Sinshad's PC Games, in 2026-12-17)"
+ ],
+ "skipped": [
+  {
+   "u": "vlogger_shadow",
+   "said": "Hhjju",
+   "why": "not a store request"
+  }
+ ],
+ "support": [
+  {
+   "u": "ponnu.9362710",
+   "issue": "DMs 18-19 Dec: can see the post but the game will not open for her (says 'kittunnila / ilaa'); she has a store (Ponnuze Garments)."
+  },
+  {
+   "u": "_ame_ena_ami_",
+   "issue": "commented 'kanunnilla' (can't see her store) on 18 Dec"
+  }
+ ],
+ "birthdays": 0,
+ "puzzle_answers": 0,
+ "photo_or_media_dms_new": 0,
+ "followers": 853
+}
