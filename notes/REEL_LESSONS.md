@@ -48,3 +48,8 @@
 - Last 5 reels (views): 16 Dec comment-reply + drone 2,049 / 95 comments (best of the daily reels); 17 Dec find-your-store + city stats 1,423 / 50 comments; 15 Dec plain list 991 / 25 (worst). Older leaders: city-name reveal 4,363, dated vote 3,753.
 - The comment-reply hook needs a store that went live; on days with no new stores the reel loses its best hook. Today used a story-style city tour of places named after followers (closest to the "story moment" that works) plus a "what next?" question to pull comments.
 - Store requests were promised "next update" in comment replies on 17 Dec but did not go live on 17 or 18 Dec: getting them live is the best fix for reel reach too.
+
+## 19 Dec check
+- 18 Dec city tour (followers' places, no new stores): 1,357 views, 15 comments, 11.8 s avg watch - fewest comments of the daily reels. 17 Dec find-your-store: 1,459 / 51. 16 Dec comment-reply + drone: 2,073 / 101 (still best daily reel). City-name reveal 4,365 and dated vote 3,753 still lead overall.
+- Lesson: on no-new-store days a "tour" with no reason to reply gets few comments; the best daily reel had a real person's comment + their store going live.
+- Still no new stores live (pending/2026-12-17, -18, -19 = ~27 stores waiting; store job has no KAWAI-MALL access). Today: a funny "full day in the mall" story through real stores (Brown Coffee -> Dragon Mandi's -> Burger Mallu -> Mahin Ambulance Service -> Ameya's Gym -> Flicker Nest Cinema) + an easy comment question ("which shop would you visit?"), 38.8 s, drone opening, no promises about pending stores.
