@@ -59,3 +59,9 @@
 - Funny story beats a tour or list on no-new-store days (19 Dec > 18 Dec), but comments come from a clear, easy reason to reply.
 - Still no new stores live (KAWAI-MALL insta-mall-data unchanged since 16 Dec; pending/2026-12-17..20 waiting). No comment-reply hook possible.
 - Today: "ARVENCIA funny awards" from real stores (Best copy: 3 Leeny Shoes + 1 Lenny Shoes; Attitude: Ego Shop; Hunger: Mandi Venoo; Mystery: Devil Fruit Shop; Speed: Godzilla Go) + easy comment question "which award does your shop want?", drone opening, 15 fast store flashes under the rule, 49.6 s. No promises about pending stores.
+
+## 21 Dec check
+- Last 5 reels (views / comments): 16 Dec comment-reply + drone 2,114 / 103 (best daily reel); 19 Dec full-day story 1,619 / 30; 20 Dec funny awards 1,507 / 24; 17 Dec find-your-store 1,489 / 52; 18 Dec city tour 1,419 / 17. Older leaders: city-name reveal 4,379 / 186, dated vote 3,758 / 176.
+- Funny stories from real stores hold ~1.5k views, but comments keep falling when the question is about the page itself. Best comments came from a real person + a reason to reply (vote, their store).
+- Still no new stores live (6th day; pending/2026-12-17..21 waiting). No comment-reply hook possible.
+- Today: seasonal + tag-a-friend angle: "What gift for your Christmas Friend?" gift guide through real stores (BTSS Korean Shop for the BTS fan, Merziha Frame Shop for the selfie addict, Mandi Venoo for the hungry one, Ego Shop for the attitude one, Anagha's Dark Chocolate for "diet from tomorrow") + 13 fast gift-shop flashes + "tag your Christmas friend and comment which shop". Tagging should bring new viewers; check shares/comments tomorrow. 43.2 s, drone opening, real camera pushes and a tracking shot.
