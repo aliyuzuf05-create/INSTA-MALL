@@ -65,3 +65,9 @@
 - Funny stories from real stores hold ~1.5k views, but comments keep falling when the question is about the page itself. Best comments came from a real person + a reason to reply (vote, their store).
 - Still no new stores live (6th day; pending/2026-12-17..21 waiting). No comment-reply hook possible.
 - Today: seasonal + tag-a-friend angle: "What gift for your Christmas Friend?" gift guide through real stores (BTSS Korean Shop for the BTS fan, Merziha Frame Shop for the selfie addict, Mandi Venoo for the hungry one, Ego Shop for the attitude one, Anagha's Dark Chocolate for "diet from tomorrow") + 13 fast gift-shop flashes + "tag your Christmas friend and comment which shop". Tagging should bring new viewers; check shares/comments tomorrow. 43.2 s, drone opening, real camera pushes and a tracking shot.
+
+## 22 Dec check
+- Last 5 reels (views / comments): 16 Dec comment-reply + drone 2,120 / 103 (best daily reel); 19 Dec full-day story 1,639 / 30; 20 Dec funny awards 1,547 / 26; 17 Dec find-your-store 1,494 / 52; 18 Dec city tour 1,430 / 17; 21 Dec Christmas-friend tag reel 1,371 / 21 after 1 day (weakest start). Older leaders: city-name reveal 4,383 / 186, dated vote 3,758 / 176.
+- Tag-a-friend did not lift reach. The find-your-store reel (17 Dec) still has the 2nd-most comments of the daily reels: "pause and look" + a simple reply reason works on no-new-store days.
+- Still no new stores live (7th day; pending/2026-12-17..22 waiting). No comment-reply hook possible.
+- Today: "449 shops - is yours here? pause and look" + Christmas-in-3-days angle with jokes on real stores (Cake Kada -> Mineral Water shop -> Taxi Albina "check the meter" -> Zayan Iphone for Christmas photos) + 25 fast store flashes (0.55 s each) + easy reply reason "found your shop? comment its name + 🎄". 43 s, drone opening (one pass, coins hidden, always day).
