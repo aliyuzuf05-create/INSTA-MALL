@@ -1,0 +1,57 @@
+{
+ "date": "2026-12-22",
+ "status": "NOT LIVE - needs adding to KAWAI-MALL insta-mall-data/stores.json together with pending/2026-12-17 to -21 (sixth run in a row without push access to the KAWAI-MALL repo; this scheduled task only has aliyuzuf05-create/insta-mall, whose site just forwards to kawaiimallcity.com/insta-mall/). Live INSTA MALL still has 449 stores (checked KAWAI-MALL main read-only). Nobody has been told their store is open; no story posted.",
+ "new_stores": [
+  {
+   "u": "n.iranjan.___",
+   "n": "Sreee's Jersey Shop",
+   "c": "Sports",
+   "e": "👕",
+   "d": "Sreee's jersey shop",
+   "l": 0,
+   "nw": 1,
+   "_src": "comment",
+   "_comment_id": "18162402967521408"
+  }
+ ],
+ "second_shops": [
+  {
+   "u": "sreejapsreeja8",
+   "n": "Sreeja's മീൻ കട",
+   "c": "Grocery",
+   "e": "🐟",
+   "d": "eniku oru meen kada venam",
+   "l": 0,
+   "nw": 1,
+   "_src": "comment",
+   "_comment_id": "18113517983528074",
+   "_note": "already has live Rose's Chocolate (Food); clearly asks for a different shop"
+  }
+ ],
+ "special_place_requests": [],
+ "villa_requests": [],
+ "repeats_already_pending": [
+  "razaleyyy.yy (Razal's Saudi Shavaya, 2026-12-21) - 'Saudi shawaya' again",
+  "_jewel_15 (Jewel's Dance & Music Class, 2026-12-18) - asked again",
+  "_sinshad_shizz_ (Sinshad's PC Game Shop, 2026-12-17) - asked again",
+  "_amiyyeee_ (Song Shop, 2026-12-17) - 'Song shop plssssss pls pls pls' again",
+  "ponnu.9362710 (live Ponnuze Garments) - commented 'Ponnu'; was already told the shop is open"
+ ],
+ "third_shop_requests_not_added": [
+  "sheruuu.__ - 'Khadheeja jajas book shop' posted 6 times on 21 Dec (has live Sheru & Nechi's Funny Games + pending second shop Shibi Unlimited Food); maybe for a friend Khadheeja - Ali to decide"
+ ],
+ "award_ideas_not_shops": [
+  "rajas__vibe_: 'Statinory award' (has live Rajas Kawai Store)"
+ ],
+ "support": [
+  {
+   "u": "ponnu.9362710",
+   "issue": "game still won't open on Vivo X Pro 3 (last DM 19 Dec, still open)"
+  }
+ ],
+ "birthdays": 0,
+ "puzzle_answers": 0,
+ "photo_or_media_dms_new": [],
+ "note": "No DMs updated since the last run. kutty_kawaii (someone else, not this run) already replied to n.iranjan.___, sreejapsreeja8, sheruuu.__ and the repeats saying it will come in the next update.",
+ "followers": 860
+}
