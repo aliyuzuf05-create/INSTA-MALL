@@ -71,3 +71,8 @@
 - Tag-a-friend did not lift reach. The find-your-store reel (17 Dec) still has the 2nd-most comments of the daily reels: "pause and look" + a simple reply reason works on no-new-store days.
 - Still no new stores live (7th day; pending/2026-12-17..22 waiting). No comment-reply hook possible.
 - Today: "449 shops - is yours here? pause and look" + Christmas-in-3-days angle with jokes on real stores (Cake Kada -> Mineral Water shop -> Taxi Albina "check the meter" -> Zayan Iphone for Christmas photos) + 25 fast store flashes (0.55 s each) + easy reply reason "found your shop? comment its name + 🎄". 43 s, drone opening (one pass, coins hidden, always day).
+
+## 23 Dec check
+- Last reels (views / comments / avg watch): 16 Dec comment-reply + drone 2,127 / 141 / 14.8 s (still best daily reel); 19 Dec full-day story 1,645 / 37 / 10.6 s; 20 Dec funny awards 1,565 / 31 / 11.3 s; 17 Dec find-your-store 1,496 / 67 / 10.6 s; 21 Dec Christmas friend 1,475 / 23 / 10.2 s; 22 Dec find-your-store + Christmas 494 / 9 / 7.0 s after 1 day (weakest); 22 Dec evening teddy-fit game teaser 580 / 5 / 4.5 s.
+- Repeating the find-your-store hook with the same 449 stores did not work. A real person's comment + their store going live is the best hook: use it whenever stores are added.
+- Today: comment-reply hook (@_sinshad_shizz_ "Sinshad's barber shop please", joke: got a PC game shop yesterday, now needs a haircut), drone from his store, jokes on Football Shop, 5 Star vs 7 Star Hotel, Thattukada, Motivation Kada, Comedy Centre. 77 new stores since the 22 Dec evening update (75 + 2 today), all shown; silent ones as 3 signs per 0.75 s on the beat + "pause and find your store". 49.6 s, one voice take (337 credits), one cut in a real silence.
