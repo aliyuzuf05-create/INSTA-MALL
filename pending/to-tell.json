@@ -1,1 +1,693 @@
-[]
+[
+ {
+  "u": "_.fousiya_saleem",
+  "n": "Fousiya's Waffle Shop",
+  "src": "comment",
+  "comment_id": "18140803696670388"
+ },
+ {
+  "u": "_nir4nj4n_v_",
+  "n": "Niranjan's Edit Studio",
+  "src": "comment",
+  "comment_id": "18259572226309347"
+ },
+ {
+  "u": "faihahere",
+  "n": "Faiha's Korean Shop",
+  "src": "dm",
+  "comment_id": null,
+  "recipient_id": "3143215206031728"
+ },
+ {
+  "u": "justtt._adwiiithhh",
+  "n": "Byrex Gaming Studio",
+  "src": "comment",
+  "comment_id": "18108378602374108"
+ },
+ {
+  "u": "rithuwww",
+  "n": "Rithu's Beauty Parlour",
+  "src": "comment",
+  "comment_id": "17925691029538465"
+ },
+ {
+  "u": "_.mhd.mehraaj",
+  "n": "Mehraaj Die Cast Shop",
+  "src": "comment",
+  "comment_id": "18088100999361874"
+ },
+ {
+  "u": "_shamil_347",
+  "n": "Shamil's Gaming Hub",
+  "src": "comment",
+  "comment_id": "18202285003391880"
+ },
+ {
+  "u": "shaxzar_s",
+  "n": "Ayrin Born Baby Dress Shop",
+  "src": "comment",
+  "comment_id": "18108918167378755"
+ },
+ {
+  "u": "rashina688",
+  "n": "Raja Playing Shop",
+  "src": "comment",
+  "comment_id": "17998930428118540"
+ },
+ {
+  "u": "mhd__razaa__",
+  "n": "Shaique Football Shop",
+  "src": "comment",
+  "comment_id": "18658695109026537"
+ },
+ {
+  "u": "diya_3_x",
+  "n": "Diya's Dress Shop",
+  "src": "comment",
+  "comment_id": "18111107609740961"
+ },
+ {
+  "u": "itx_hishameeyyy",
+  "n": "Haani Luluu Mall",
+  "src": "comment",
+  "comment_id": "17921953149264032"
+ },
+ {
+  "u": "hemin_alimiyan",
+  "n": "Hemin Dress Kada",
+  "src": "comment",
+  "comment_id": "18136001215874552"
+ },
+ {
+  "u": "ad__wxt",
+  "n": "Adwait's Jersey Shop",
+  "src": "comment",
+  "comment_id": "17981118753178316"
+ },
+ {
+  "u": "sumayyaaa21",
+  "n": "Hilatmal Rizwan Mall",
+  "src": "comment",
+  "comment_id": "18663744175008016"
+ },
+ {
+  "u": "kazoolzero",
+  "n": "Kazool Chips Kada",
+  "src": "comment",
+  "comment_id": "18382255567300624"
+ },
+ {
+  "u": "shahbaaeeeyyyy.__",
+  "n": "Shahba's Jewellery Shop",
+  "src": "comment",
+  "comment_id": "17982381816190476"
+ },
+ {
+  "u": "abi__r__amiiiiii",
+  "n": "Malu's Zudioo",
+  "src": "comment",
+  "comment_id": "18150155101580259"
+ },
+ {
+  "u": "azee_z39",
+  "n": "Kinder Joyy Palavidham",
+  "src": "comment",
+  "comment_id": "18104461823557578"
+ },
+ {
+  "u": "_a_r_a_d_h_y_a_s",
+  "n": "Aradhya's Photo Shop",
+  "src": "comment",
+  "comment_id": "18116121590574006"
+ },
+ {
+  "u": "ft_nechuuu",
+  "n": "Agasthyar Dance Academy",
+  "src": "comment",
+  "comment_id": "18460507207124930"
+ },
+ {
+  "u": "__reesha__cute.143",
+  "n": "Reesha Beauty Parlour",
+  "src": "comment",
+  "comment_id": "18083891375715989"
+ },
+ {
+  "u": "jzt_arjunh",
+  "n": "Arjun Sports Shop",
+  "src": "comment",
+  "comment_id": "17942198607406886"
+ },
+ {
+  "u": "71sreenandhana",
+  "n": "Sreenandhana's Salon",
+  "src": "comment",
+  "comment_id": "18204197614396266"
+ },
+ {
+  "u": "jaya29881",
+  "n": "Jaya's Mandhi Shop",
+  "src": "comment",
+  "comment_id": "18607983937068838"
+ },
+ {
+  "u": "f_a_thi_ma_n_i_y_a",
+  "n": "Fathima's Medical Shop",
+  "src": "comment",
+  "comment_id": "18446124058178291"
+ },
+ {
+  "u": "asiyabava123",
+  "n": "Rishwa Dress Shop",
+  "src": "comment",
+  "comment_id": "18245412391318883"
+ },
+ {
+  "u": "its_ninhaahh",
+  "n": "Sports by Ninha",
+  "src": "comment",
+  "comment_id": "18186848662433011"
+ },
+ {
+  "u": "ahsane_ikaa",
+  "n": "Ente Bakery",
+  "src": "comment",
+  "comment_id": "18159280336540136"
+ },
+ {
+  "u": "utharaunni6",
+  "n": "Uthara's Burger Shop",
+  "src": "comment",
+  "comment_id": "18665678449017779"
+ },
+ {
+  "u": "devooty434",
+  "n": "Devu's Pizza Hutt",
+  "src": "comment",
+  "comment_id": "18123588419334869"
+ },
+ {
+  "u": "benj4cob_lijo",
+  "n": "Ben's Sports Shop",
+  "src": "comment",
+  "comment_id": "18090248084329618"
+ },
+ {
+  "u": "_shan_nuhhhhhh",
+  "n": "Shadow Gaming Hubb",
+  "src": "comment",
+  "comment_id": "18104684147659050"
+ },
+ {
+  "u": "sidd.arth3820",
+  "n": "Siddharth's Car Shop",
+  "src": "comment",
+  "comment_id": "18062180789805884"
+ },
+ {
+  "u": "sivanijayaraj14",
+  "n": "Sivani's Super Market + Black Pink Cute Shop",
+  "src": "comment",
+  "comment_id": "18266850514308473"
+ },
+ {
+  "u": "dhechuzzzzz",
+  "n": "Dhechu's Mandhi Shop",
+  "src": "comment",
+  "comment_id": "18122952590604180"
+ },
+ {
+  "u": "_ad_x_p",
+  "n": "Sighn Laban",
+  "src": "comment",
+  "comment_id": "18114846296283338"
+ },
+ {
+  "u": "ishithashine77",
+  "n": "Ishitha's Stationery Shop",
+  "src": "comment",
+  "comment_id": "18035281343696385"
+ },
+ {
+  "u": "_hidhayaaah_",
+  "n": "Hidhaya's Swimming Pool",
+  "src": "comment",
+  "comment_id": "17882935752651151"
+ },
+ {
+  "u": "nivin_dev_",
+  "n": "Nivin's Shoe Zone",
+  "src": "comment",
+  "comment_id": "18024489260958417"
+ },
+ {
+  "u": "j4s._nahh",
+  "n": "Jasna Beauty Parlour",
+  "src": "comment",
+  "comment_id": "18104412770084944"
+ },
+ {
+  "u": "ammuhhh_947",
+  "n": "Ammus Fancy Shop",
+  "src": "comment",
+  "comment_id": "18086483393361482"
+ },
+ {
+  "u": "_.nainikaah._",
+  "n": "Nainika's Thattukada",
+  "src": "comment",
+  "comment_id": "18404884396206055"
+ },
+ {
+  "u": "simijohn2026",
+  "n": "Richa's Cute & Stationery Items",
+  "src": "comment",
+  "comment_id": "17871255591680577"
+ },
+ {
+  "u": "diyaacz",
+  "n": "Diya's Mandhi Kada",
+  "src": "comment",
+  "comment_id": "18139809979778638"
+ },
+ {
+  "u": "_resinart_work0",
+  "n": "Ziya's Makeup Shop",
+  "src": "comment",
+  "comment_id": "18404821132166722"
+ },
+ {
+  "u": "shameema2284",
+  "n": "Meharin's Beauty Parlour",
+  "src": "comment",
+  "comment_id": "18114607604225309"
+ },
+ {
+  "u": "h.259732",
+  "n": "H's Dance Class",
+  "src": "comment",
+  "comment_id": "17980092522179133"
+ },
+ {
+  "u": "rekh_acr",
+  "n": "Rekha's Crochet Shop",
+  "src": "comment",
+  "comment_id": "18144003334633807"
+ },
+ {
+  "u": "_.krishna_.lal_",
+  "n": "Krishnalal's Toy Shop",
+  "src": "comment",
+  "comment_id": "17989302195104294"
+ },
+ {
+  "u": "_.anas._.eeey._",
+  "n": "Amna Makeup",
+  "src": "comment",
+  "comment_id": "18170123938495831"
+ },
+ {
+  "u": "njan_aswin________",
+  "n": "Sree Mandhi",
+  "src": "comment",
+  "comment_id": "18280481902307124"
+ },
+ {
+  "u": "anas._anaxx",
+  "n": "Anas Mocktail Bar",
+  "src": "comment",
+  "comment_id": "17917837890577356"
+ },
+ {
+  "u": "thunify",
+  "n": "Thunify Theatre",
+  "src": "comment",
+  "comment_id": "18400831846228620"
+ },
+ {
+  "u": "shamnacshareef",
+  "n": "Remin's Football Stadium (city)",
+  "src": "comment",
+  "comment_id": "17913394254672049"
+ },
+ {
+  "u": "cr_xoorya07",
+  "n": "Surya's Manthi",
+  "src": "comment",
+  "comment_id": "18133433839904144"
+ },
+ {
+  "u": "l_ee_na_123",
+  "n": "Leena's Fancy Shop",
+  "src": "comment",
+  "comment_id": "17922128874515066"
+ },
+ {
+  "u": "sreej_ika",
+  "n": "Sreejika's Hockey Stick Shop",
+  "src": "comment",
+  "comment_id": "17921934543520374"
+ },
+ {
+  "u": "be4uitful_insha",
+  "n": "Insha's Dress Shop",
+  "src": "comment",
+  "comment_id": "18136500271805568"
+ },
+ {
+  "u": "faizaneeeey_18",
+  "n": "Feraro Cakes and Pastries",
+  "src": "comment",
+  "comment_id": "18004705185036084"
+ },
+ {
+  "u": "itzz_me_allu__",
+  "n": "Tech Land Mobiles",
+  "src": "comment",
+  "comment_id": "18419134246092468"
+ },
+ {
+  "u": "akxhy_y",
+  "n": "Messi Football Academy",
+  "src": "comment",
+  "comment_id": "18115980068246687"
+ },
+ {
+  "u": "a_p_a_r_n_a_301412",
+  "n": "Aparna Garden",
+  "src": "comment",
+  "comment_id": "18215198773317438"
+ },
+ {
+  "u": "iron_.man_2015_",
+  "n": "Gaming Console Shop",
+  "src": "comment",
+  "comment_id": "18137466211691213"
+ },
+ {
+  "u": "it____s__asif",
+  "n": "Asif Toilet",
+  "src": "comment",
+  "comment_id": "18057795476604047"
+ },
+ {
+  "u": "iamkunji_1_3_4",
+  "n": "Aditi Bharathanatyam Dance Costume Shop",
+  "src": "comment",
+  "comment_id": "17923819446539746"
+ },
+ {
+  "u": "tis__shadow",
+  "n": "Shadow Hot Wheelz Store",
+  "src": "comment",
+  "comment_id": "18012669393008114"
+ },
+ {
+  "u": "edhanjoby2334",
+  "n": "Edhan's Game Center",
+  "src": "comment",
+  "comment_id": "17922488739262309"
+ },
+ {
+  "u": "dhiluku__jith",
+  "n": "Dhilu's Turf",
+  "src": "comment",
+  "comment_id": "17962255227291714"
+ },
+ {
+  "u": "sinnuuyyyyy",
+  "n": "Sinnu's Chocolate Shop",
+  "src": "comment",
+  "comment_id": "17982298560187808"
+ },
+ {
+  "u": "shantha.kumari.64744",
+  "n": "Shantha's Gaming Cafe",
+  "src": "comment",
+  "comment_id": "18149739649593781"
+ },
+ {
+  "u": "a4shay716",
+  "n": "Akshay's Theatre",
+  "src": "comment",
+  "comment_id": "18080651522759667"
+ },
+ {
+  "u": "lak_hasaru_",
+  "n": "Lak's Car Shop",
+  "src": "comment",
+  "comment_id": "17930902842204570"
+ },
+ {
+  "u": "aifahh_._",
+  "n": "Aifah's Art Shop",
+  "src": "comment",
+  "comment_id": "17903114190406182"
+ },
+ {
+  "u": "bhavyabhadran74",
+  "n": "Bhavya's Cute Items",
+  "src": "comment",
+  "comment_id": "18138554728763065"
+ },
+ {
+  "u": "anjx.uhhh",
+  "n": "Anju's Beauty Parlour",
+  "src": "comment",
+  "comment_id": "18134742292699526"
+ },
+ {
+  "u": "hajara_.nabeel",
+  "n": "Lizu's Diecuts Mart",
+  "src": "comment",
+  "comment_id": "18175436875486746"
+ },
+ {
+  "u": "rameesa2313",
+  "n": "Rameesa's Momos Shop",
+  "src": "comment",
+  "comment_id": "18092248616562832"
+ },
+ {
+  "u": "kel.viya",
+  "n": "Viya Pinteresty Shop",
+  "src": "comment",
+  "comment_id": "18140100151819569"
+ },
+ {
+  "u": "mhd.shay_aan",
+  "n": "Shayaan's Padakkam Shop",
+  "src": "comment",
+  "comment_id": "18142247347651828"
+ },
+ {
+  "u": "haizam_abdulla8",
+  "n": "Haizam's Hot Wheelz Shop",
+  "src": "comment",
+  "comment_id": "18142021957734700"
+ },
+ {
+  "u": "4ishh.ziya_",
+  "n": "Aisha's Yarn Shop",
+  "src": "comment",
+  "comment_id": "18028521959712268"
+ },
+ {
+  "u": "faseelafaisal911",
+  "n": "Filza Dress Shop",
+  "src": "comment",
+  "comment_id": "18119326868143045"
+ },
+ {
+  "u": "nishanath498",
+  "n": "Hazreen Ayisha Crochet Shop",
+  "src": "comment",
+  "comment_id": "18147284254614788"
+ },
+ {
+  "u": "sahla1785",
+  "n": "Zidan Football Shop",
+  "src": "comment",
+  "comment_id": "17931344763444709"
+ },
+ {
+  "u": "jaseela___ayoob",
+  "n": "Heyzzan Gaming Centre",
+  "src": "comment",
+  "comment_id": "18096971195241170"
+ },
+ {
+  "u": "asiya94212",
+  "n": "Asiya's Mini Mall",
+  "src": "comment",
+  "comment_id": "18365647522218035"
+ },
+ {
+  "u": "moli926748",
+  "n": "Daisy Jewel",
+  "src": "comment",
+  "comment_id": "18121136909336146"
+ },
+ {
+  "u": "subramanyan823",
+  "n": "Himrich Jewellery",
+  "src": "comment",
+  "comment_id": "18124817507084135"
+ },
+ {
+  "u": "aaruuuzzz_",
+  "n": "Aaru's Mandi Kada",
+  "src": "comment",
+  "comment_id": "17894861775624159"
+ },
+ {
+  "u": "eevaprasanth",
+  "n": "Eeva's Mandhi Kada",
+  "src": "comment",
+  "comment_id": "18035785928859647"
+ },
+ {
+  "u": "vasukhi71",
+  "n": "Vasukhi's Ice Cream Shop",
+  "src": "comment",
+  "comment_id": "17982945600176050"
+ },
+ {
+  "u": "___bil__al____",
+  "n": "Bilal's Xmas Mocktail Bar",
+  "src": "comment",
+  "comment_id": "18158392645526543"
+ },
+ {
+  "u": "noushad17985",
+  "n": "Minha Book Shop",
+  "src": "comment",
+  "comment_id": "18142578325670342"
+ },
+ {
+  "u": "afna.ahh55",
+  "n": "Afna Crochet",
+  "src": "comment",
+  "comment_id": "18159963130533933"
+ },
+ {
+  "u": "_eshxn_._",
+  "n": "Novera Technology",
+  "src": "comment",
+  "comment_id": "17923908408498533"
+ },
+ {
+  "u": "ashamanoj4m",
+  "n": "Theertha Manoj Dance Shop",
+  "src": "comment",
+  "comment_id": "18123915373959976"
+ },
+ {
+  "u": "saraswathiyamma.t.k",
+  "n": "Saraswathi Hotel",
+  "src": "comment",
+  "comment_id": "17925627717521900"
+ },
+ {
+  "u": "azadasif33",
+  "n": "Azad's Hot Wheelz Shop",
+  "src": "comment",
+  "comment_id": "17947916760095393"
+ },
+ {
+  "u": "ihh.saanh_",
+  "n": "Ihsan RC Car Shop",
+  "src": "comment",
+  "comment_id": "17962443648324624"
+ },
+ {
+  "u": "salma_nasar_c_m",
+  "n": "Salma's Shawaya",
+  "src": "comment",
+  "comment_id": "18151613734716354"
+ },
+ {
+  "u": "_aadi_2___",
+  "n": "Aadi Theater",
+  "src": "comment",
+  "comment_id": "18033713267874164"
+ },
+ {
+  "u": "salihasalim3",
+  "n": "Hannah's Mandi Shop",
+  "src": "comment",
+  "comment_id": "18121836527327170"
+ },
+ {
+  "u": "naseema_niyas03",
+  "n": "Naseema's Beauty Parlour",
+  "src": "comment",
+  "comment_id": "17910201165353695"
+ },
+ {
+  "u": "madhavan77661",
+  "n": "Purple Shop",
+  "src": "comment",
+  "comment_id": "17905156176503812"
+ },
+ {
+  "u": "_r4m1n._",
+  "n": "Ramin's Football Shop",
+  "src": "comment",
+  "comment_id": "18151069570595963"
+ },
+ {
+  "u": "its.sremii",
+  "n": "Sticker World",
+  "src": "comment",
+  "comment_id": "18109394606345855"
+ },
+ {
+  "u": "______ayan___10",
+  "n": "Ayan's Car Shop",
+  "src": "comment",
+  "comment_id": "18020992088973014"
+ },
+ {
+  "u": "shaxn__n",
+  "n": "Signn Laban",
+  "src": "comment",
+  "comment_id": "18104061836228721"
+ },
+ {
+  "u": "abdl.hafeey",
+  "n": "Aapy Sports Items",
+  "src": "comment",
+  "comment_id": "18038939189889362"
+ },
+ {
+  "u": "rif_a6971",
+  "n": "Rifa's Chocolate Shop",
+  "src": "comment",
+  "comment_id": "17976120273194672"
+ },
+ {
+  "u": "_fathimaaa._._",
+  "n": "Fathima Sulthana Bouquet Shop",
+  "src": "comment",
+  "comment_id": "18049995146836527"
+ },
+ {
+  "u": "_sweet_butterflies_.__",
+  "n": "Sweet Butterflies ASMR Squishy Shop",
+  "src": "comment",
+  "comment_id": "18100588022263903"
+ },
+ {
+  "u": "kunji146",
+  "n": "Kunji's Thattu Kada",
+  "src": "comment",
+  "comment_id": "18141488506830636"
+ },
+ {
+  "u": "sudhakaran.e.n.n",
+  "n": "SreeLakshmi Ice Cream Shop",
+  "src": "comment",
+  "comment_id": "18119729018130822"
+ }
+]
