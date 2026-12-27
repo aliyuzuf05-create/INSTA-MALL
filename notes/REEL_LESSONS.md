@@ -1,5 +1,12 @@
 # @kutty_kawaii reel lessons (read before every reel, add to it after every reel)
 
+## CAPTION RULE (Ali, 28 December 2026; wins over "5-8 hashtags" in the task)
+- First line = the comment-reply hook, as strong as always. The reel itself, its script and its hook do NOT change because of this.
+- Within the next 3 lines, one natural Malayalam sentence with ONE search phrase that is true for the reel: malayalam comedy reels, malayalam game, 3D game malayalam, or today's topic (barber shop, school, food ...). Not a list of keywords.
+- AT MOST 5 hashtags, never more (Instagram announced a limit of 5 in December 2025): #instamall, #malayalamreels or #mallureels, #3dgame, and 1-2 about today's topic. Change the topic tags every day.
+- @mentions, the follow + comment rule and the AI label stay. No vidIQ and no extra Composio calls for this.
+- Write the phrase used in the day's check below. Never claim that it caused views: the hook does most of the work.
+
 ## Numbers so far (lifetime, checked 2026-12-15)
 | Posted | Topic / hook | Views | Avg watch | Likes | Comments | Shares | Saves |
 |---|---|---|---|---|---|---|---|
