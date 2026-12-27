@@ -1,5 +1,14 @@
 # @kutty_kawaii reel lessons (read before every reel, add to it after every reel)
 
+## PUBLISH WITH COMPOSIO, NOT VIDIQ (Ali, 28 December 2026; replaces the vidIQ steps b and c under "STEP 3 - Host and publish" of the scheduled reel task)
+The MP4 is already public on our own site, so no vidIQ upload is needed. Instagram has no "schedule" here: prepare it early, then publish at 4:00 PM IST yourself (wait in the foreground, never end the turn before).
+1. ALWAYS name account `instagram_undate-seance`. First INSTAGRAM_GET_USER_INFO with ig_user_id "me": username must be `kutty_kawaii`. The default Instagram account is now gizmo__cart: a call without an account would post on the wrong page.
+2. List the newest reels (INSTAGRAM_GET_IG_USER_MEDIA, limit 5). If today's reel is already there, stop: never post twice.
+3. About 15:45 IST, once https://insta-mall.pages.dev/reels/<YYYY-MM-DD>.mp4 loads: INSTAGRAM_POST_IG_USER_MEDIA with ig_user_id "29514208708189336", media_type REELS, video_url = that address, caption (Malayalam, NO URLs, see CAPTION RULE), share_to_feed true, is_ai_generated true (always). Check INSTAGRAM_GET_POST_STATUS about once a minute until FINISHED. On ERROR make a new container once.
+4. At 16:00 IST: INSTAGRAM_POST_IG_USER_MEDIA_PUBLISH with ig_user_id, creation_id, max_wait_seconds 120.
+5. After an error or unclear answer list the reels again first. Only if today's reel is NOT there: try once more, then use the old vidIQ step of the task ONCE as the backup. If Instagram reports a block, spam or action limit: stop, use no backup, tell Ali.
+6. Read back with INSTAGRAM_GET_IG_MEDIA (permalink, caption, is_ai_generated). Tell Ali: posted with Composio or with the vidIQ backup, the link, AI label on or not.
+
 ## CAPTION RULE (Ali, 28 December 2026; wins over "5-8 hashtags" in the task)
 - First line = the comment-reply hook, as strong as always. The reel itself, its script and its hook do NOT change because of this.
 - Within the next 3 lines, one natural Malayalam sentence with ONE search phrase that is true for the reel: malayalam comedy reels, malayalam game, 3D game malayalam, or today's topic (barber shop, school, food ...). Not a list of keywords.
