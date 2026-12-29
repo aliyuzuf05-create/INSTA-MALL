@@ -124,3 +124,11 @@ The MP4 is already public on our own site, so no vidIQ upload is needed. Instagr
 - Tech: patched copy of KAWAI-MALL index.html rendered frame by frame (fake performance.now, own loop calls, all boards at 640 px preloaded) = 0.25 s per 1080x1920 frame; run ~60 unseen frames before each cut so shelves and sky are loaded.
 - IMPORTANT for the 29 Dec reel: the 28 Dec store update (18 new stores, 751 -> 769, + 1 special place) was pushed at 15:50 IST, after the 28 Dec reel was already made and loaded. They are NOT in any reel yet. On 29 Dec show them too: compare stores.json and fan_places.json with commit 6b84151, not only with "before today". Their request comments can be used for the comment-reply hook.
 - Posted with Composio at 16:00 IST, AI label on: https://www.instagram.com/reel/DhfQiIJhtQk/
+
+## 29 Dec check
+- Last reels (views / comments / avg watch): 24 Dec 8,209 / 461 / 17.5 s (still BEST EVER); 25 Dec 3,885 / 204 / 16.2 s; 26 Dec 3,092 / 146 / 16.3 s; 27 Dec 1,858 / 66 / 11.4 s; 28 Dec (no new stores, New Year diet) 1,798 / 58 / 11.2 s after 1 day.
+- Lesson used: a real funny comment + one connected joke chain + an easy A-or-B question.
+- Today: comment-reply hook (@sarathy_yy, broken slipper) -> new dress -> makeup -> used car -> mandhi + laban -> theatre -> pharmacy -> Liza's Amusement Park. 32 new stores (18 from 28 Dec + 14 from 29 Dec), 24 silent ones as 4 boards per 0.6 s. 50.5 s, one voice take (379 credits), uncut.
+- Search phrase in the caption: "malayalam comedy reels". Topic tags: #newyear #shopping.
+- Tech: the game's STORES order differs from stores.json (grouped by category, several lanes), so look stores up by u + n. Hide the lane banners (x = +-150, per laneX) or they block the camera.
+- Posted with Composio at 16:00 IST, AI label on: https://www.instagram.com/reel/Dhh1uyoxztF/
