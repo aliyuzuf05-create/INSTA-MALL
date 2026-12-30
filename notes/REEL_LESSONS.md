@@ -132,3 +132,11 @@ The MP4 is already public on our own site, so no vidIQ upload is needed. Instagr
 - Search phrase in the caption: "malayalam comedy reels". Topic tags: #newyear #shopping.
 - Tech: the game's STORES order differs from stores.json (grouped by category, several lanes), so look stores up by u + n. Hide the lane banners (x = +-150, per laneX) or they block the camera.
 - Posted with Composio at 16:00 IST, AI label on: https://www.instagram.com/reel/Dhh1uyoxztF/
+
+## 30 Dec check
+- Last reels (views / comments / avg watch): 24 Dec 8,360 / 463 / 17.6 s (still BEST EVER); 25 Dec 3,900 / 204 / 16.2 s; 26 Dec 3,122 / 149 / 16.3 s; 27 Dec 1,889 / 66 / 11.4 s; 28 Dec 1,882 / 60 / 11.4 s; 29 Dec 1,713 / 59 / 14.0 s, 8 shares after 1 day.
+- Lesson used: real funny comment + one connected joke chain on one theme + an easy A-or-B question, under 50 s.
+- Today: comment-reply hook (@ariyatha_kadhaka "no business in my shop, so a new branch here") -> audience for the new cartoon (Fathi's School) -> ice cream -> arawana (mandhi yesterday) -> beauty parlour -> massage -> sofa -> Misiriya Store. 8 updates, all narrated, 47.3 s, one voice take (389 credits), uncut.
+- Search phrase in the caption: "malayalam comedy reels". Topic tags: #animation #school.
+- Tech: open the local game with ?city, or the Sale Rush front door keeps rendering and loading takes over 10 minutes (with ?city: 4 s). One daemon page + fake performance.now renders 0.27 s per 1080x1920 frame.
+- Posted with Composio at 16:00 IST, AI label on, designed cover: https://www.instagram.com/reel/DhkafSdows4/
