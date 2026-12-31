@@ -140,3 +140,11 @@ The MP4 is already public on our own site, so no vidIQ upload is needed. Instagr
 - Search phrase in the caption: "malayalam comedy reels". Topic tags: #animation #school.
 - Tech: open the local game with ?city, or the Sale Rush front door keeps rendering and loading takes over 10 minutes (with ?city: 4 s). One daemon page + fake performance.now renders 0.27 s per 1080x1920 frame.
 - Posted with Composio at 16:00 IST, AI label on, designed cover: https://www.instagram.com/reel/DhkafSdows4/
+
+## 31 Dec check
+- Last reels (views / avg watch / shares): 30 Dec 1,413 / 10.4 s / 7; 29 Dec 1,795 / 14.1 s / 8; 28 Dec 1,906 / 11.4 s / 4; 27 Dec 1,907 / 11.4 s / 9; 26 Dec 3,151 / 16.3 s / 40.
+- Lesson used: real funny comment + one connected joke chain on one theme + an easy A-or-B question, under 50 s.
+- Today: comment-reply hook (@2026shahu "please" x7 for a squishy shop) -> New Year's Eve chain through all 8 new stores -> "thattu kada or gaming club tonight?" -> rule. 46.6 s, one voice take (343 credits), uncut.
+- Search phrase in the caption: "malayalam comedy reels". Topic tags: #newyear #squishy.
+- Tech: patched copy of KAWAI-MALL index.html (camera hook in loop(), sky copied to camera, shoppers and blob shadow hidden, coins and lane banners hidden, hi(k) preloads 640 px boards) served at /insta-mall/?city; fake performance.now; ~1,400 frames in 7 min. Malayalam font: npm @fontsource/baloo-chettan-2, embedded.
+- Posted with Composio at 16:00 IST, AI label on, designed cover: https://www.instagram.com/reel/Dhm_V7Lia4-/
