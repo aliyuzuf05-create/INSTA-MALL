@@ -148,3 +148,11 @@ The MP4 is already public on our own site, so no vidIQ upload is needed. Instagr
 - Search phrase in the caption: "malayalam comedy reels". Topic tags: #newyear #squishy.
 - Tech: patched copy of KAWAI-MALL index.html (camera hook in loop(), sky copied to camera, shoppers and blob shadow hidden, coins and lane banners hidden, hi(k) preloads 640 px boards) served at /insta-mall/?city; fake performance.now; ~1,400 frames in 7 min. Malayalam font: npm @fontsource/baloo-chettan-2, embedded.
 - Posted with Composio at 16:00 IST, AI label on, designed cover: https://www.instagram.com/reel/Dhm_V7Lia4-/
+
+## 1 Jan check
+- Last reels (views / avg watch / shares): 31 Dec 1,614 / 14.0 s / 27; 30 Dec 1,492 / 11.0 s / 7; 29 Dec 1,868 / 13.9 s / 8; 28 Dec 1,935 / 11.4 s / 4; 26 Dec 3,174 / 16.3 s / 40.
+- Lesson used: real funny comment + one connected chain on one theme + an easy A-or-B question, under 50 s.
+- Today: comment-reply hook (@jyothilekshmi114, cake shop, a full stop after every word) -> New Year day chain: cake -> mandhi, pizza -> makeup, shoes, tattoo, aura -> K-Pop concert -> 5 star hotel. 14 new stores + concert + capsicum rename. 43.4 s, one voice take (641 credits), one cut in a real silence for the silent stores.
+- Search phrase in the caption: "malayalam comedy reels". Topic tags: #newyear #cake.
+- Tech: the game already has its own window.__g, so name a camera/debug hook something else (__r). Serve a patched KAWAI-MALL index.html at /insta-mall/?city with npm three@0.160.0 and @fontsource fonts, fake performance.now + own rAF pump; ~0.4 s per 1080x1920 frame. The followers' street signs are about 17 wide: camera at z+30, fov 72.
+- Posted with Composio at 16:00 IST, AI label on, designed cover: https://www.instagram.com/reel/DhpjqH9JjXf/
