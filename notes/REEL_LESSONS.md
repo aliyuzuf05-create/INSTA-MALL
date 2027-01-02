@@ -156,3 +156,11 @@ The MP4 is already public on our own site, so no vidIQ upload is needed. Instagr
 - Search phrase in the caption: "malayalam comedy reels". Topic tags: #newyear #cake.
 - Tech: the game already has its own window.__g, so name a camera/debug hook something else (__r). Serve a patched KAWAI-MALL index.html at /insta-mall/?city with npm three@0.160.0 and @fontsource fonts, fake performance.now + own rAF pump; ~0.4 s per 1080x1920 frame. The followers' street signs are about 17 wide: camera at z+30, fov 72.
 - Posted with Composio at 16:00 IST, AI label on, designed cover: https://www.instagram.com/reel/DhpjqH9JjXf/
+
+## 2 Jan check
+- Last reels (views / avg watch / shares): 1 Jan 469 / 15.6 s / 2 (under a day, weak start); 31 Dec 1,676 / 14.2 s / 29; 30 Dec 1,511 / 10.9 s / 7; 29 Dec 1,883 / 13.9 s / 8; 28 Dec 1,936 / 11.4 s / 4.
+- Lesson used: real funny comment + few shops in one connected chain + an easy A-or-B question.
+- Today: comment-reply hook (@zenu_mol_, "valiyoru car showroom" + pls x7) -> chocolate shop -> diet shop right opposite -> cosmetics -> Sali's second shop. 5 stores, 42.5 s, one voice take (676 credits), uncut, no cut in audio.
+- Search phrase: "malayalam comedy reels". Topic tags: #chocolate #carshowroom.
+- Tech: kawai-mall index.html patched (window.__CAM after updateCamera, banners off, shoppers hidden, own 720 px boards for today's stores via nlStoreBoard/nlBoardMesh), fake performance.now + rAF queue, served at /insta-mall/?city. In a lane: camera at zc + f*4.8, y 5.7, fov 75 fits a whole board. ~0.36 s per frame.
+- Posted with Composio at 16:00 IST, AI label on, designed cover: https://www.instagram.com/reel/DhsIzKHt9lL/
